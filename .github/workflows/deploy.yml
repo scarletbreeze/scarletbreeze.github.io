@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          repository: scarletbreeze/insight_lab
+          repository: scarletbreeze/insight-lab
           ref: main
           persist-credentials: false
       - uses: actions/setup-node@v4
